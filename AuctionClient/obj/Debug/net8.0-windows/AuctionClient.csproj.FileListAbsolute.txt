@@ -1,0 +1,16 @@
+C:\EXAM\LTM-Online_Auction\AuctionClient\bin\Debug\net8.0-windows\AuctionClient.exe
+C:\EXAM\LTM-Online_Auction\AuctionClient\bin\Debug\net8.0-windows\AuctionClient.deps.json
+C:\EXAM\LTM-Online_Auction\AuctionClient\bin\Debug\net8.0-windows\AuctionClient.runtimeconfig.json
+C:\EXAM\LTM-Online_Auction\AuctionClient\bin\Debug\net8.0-windows\AuctionClient.dll
+C:\EXAM\LTM-Online_Auction\AuctionClient\bin\Debug\net8.0-windows\AuctionClient.pdb
+C:\EXAM\LTM-Online_Auction\AuctionClient\obj\Debug\net8.0-windows\AuctionClient.GeneratedMSBuildEditorConfig.editorconfig
+C:\EXAM\LTM-Online_Auction\AuctionClient\obj\Debug\net8.0-windows\AuctionClient.AssemblyInfoInputs.cache
+C:\EXAM\LTM-Online_Auction\AuctionClient\obj\Debug\net8.0-windows\AuctionClient.AssemblyInfo.cs
+C:\EXAM\LTM-Online_Auction\AuctionClient\obj\Debug\net8.0-windows\AuctionClient.csproj.CoreCompileInputs.cache
+C:\EXAM\LTM-Online_Auction\AuctionClient\obj\Debug\net8.0-windows\AuctionClient.dll
+C:\EXAM\LTM-Online_Auction\AuctionClient\obj\Debug\net8.0-windows\refint\AuctionClient.dll
+C:\EXAM\LTM-Online_Auction\AuctionClient\obj\Debug\net8.0-windows\AuctionClient.pdb
+C:\EXAM\LTM-Online_Auction\AuctionClient\obj\Debug\net8.0-windows\AuctionClient.genruntimeconfig.cache
+C:\EXAM\LTM-Online_Auction\AuctionClient\obj\Debug\net8.0-windows\ref\AuctionClient.dll
+C:\EXAM\LTM-Online_Auction\AuctionClient\obj\Debug\net8.0-windows\AuctionClient.Forms.ClientForm.resources
+C:\EXAM\LTM-Online_Auction\AuctionClient\obj\Debug\net8.0-windows\AuctionClient.csproj.GenerateResource.cache

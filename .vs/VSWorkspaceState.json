@@ -1,0 +1,12 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\AuctionServer\\Forms",
+    "\\AuctionServer\\Helpers",
+    "\\AuctionServer\\Models",
+    "\\AuctionServer\\Network",
+    "\\AuctionServer\\Services"
+  ],
+  "SelectedNode": "\\AuctionClient",
+  "PreviewInSolutionExplorer": false
+}
